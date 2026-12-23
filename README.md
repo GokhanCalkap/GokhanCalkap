@@ -1,6 +1,6 @@
-# Kadir Gökhan Çalkap
+# Gökhan Çalkap
 
-[Kadir Gökhan Çalkap](https://calkaplabs.com/kadir-gokhan-calkap) is an independent AI researcher and the founder of
+[Gökhan Çalkap](https://calkaplabs.com/gokhan-calkap) is an independent AI researcher and the founder of
 Calkap Labs, an independent AI research lab. The lab works on getting the best possible AI out of consumer hardware.
 
 **Work**
